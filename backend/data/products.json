@@ -1,0 +1,10 @@
+[
+  { "id": "1", "title": "Shoes", "image": "/images/shoes.jpg", "price": 49.99 },
+  { "id": "2", "title": "Hat", "image": "/images/hat.jpg", "price": 19.99},
+  { "id": "3", "title": "Bag", "image": "/images/bag.jpg", "price": 25.99 },
+  { "id": "4", "title": "Notebook", "image": "/images/notebook.jpg", "price": 5.99},
+  { "id": "5", "title": "Ballpen", "image": "/images/ballpen.jpg", "price": 3.99 },
+  { "id": "6", "title": "Laptop", "image": "/images/laptop.jpg", "price": 109.99},
+  { "id": "7", "title": "Macbook", "image": "/images/macbook.jpg", "price": 250.99 },
+  { "id": "8", "title": "Ipad", "image": "/images/ipad.jpg", "price": 5.99}
+]
